@@ -1,8 +1,8 @@
 while True:
-    pikachu = 0
-    otaku = 0
-    pulpo = 0
-    anguila = 0
+    pikachu = 1
+    otaku = 1
+    pulpo = 1
+    anguila = 1
     while True:
         print("\n***** MENU SUSHI *****")
         print("1. Pikachu Roll $4500")
